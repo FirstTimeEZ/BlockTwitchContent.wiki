@@ -8,7 +8,7 @@ You can view/change the content rules by clicking the button in the address bar 
 
 ## Suggested Rules
 
-Some simple rules to get you started
+Some simple rules to get you started, this will block some bots and a good amount of chat spam.
 
 ```
 display-name=StreamElements
