@@ -21,25 +21,25 @@ display-name=StreamElements
 ```
 This only blocks messages from these exact usernames.
 
-### 2. User ID Rules
+### 2. Message Content Rules
+To block specific message patterns:
+```
+:this is an example message    # Blocks this exact message
+example phrase                 # Blocks messages containing this phrase
+!gamble                        # Blocks messages containing this command
+```
+
+### 3. User ID Rules
 For more precise user blocking:
 ```
 user-id=123456789
 ```
 **Advantage:** User IDs never change, even if the user changes their display name.
 
-### 3. User Type Rules
+### 4. User Type Rules
 Block based on user categories:
 ```
 user-type=mod
-```
-
-### 4. Message Content Rules
-To block specific message patterns:
-```
-:this is an example message    # Blocks this exact message
-example phrase                 # Blocks messages containing this phrase
-!gamble                        # Blocks messages containing this command
 ```
 
 ## Best Practices
