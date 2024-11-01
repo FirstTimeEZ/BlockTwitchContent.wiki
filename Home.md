@@ -32,7 +32,6 @@ user-id=123456789
 Block based on user categories:
 ```
 user-type=mod
-user-type=subscriber
 ```
 
 ### 4. Message Content Rules
