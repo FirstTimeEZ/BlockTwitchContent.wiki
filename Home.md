@@ -27,16 +27,24 @@ To block specific message patterns:
 :this is an example message    # Blocks this exact message
 example phrase                 # Blocks messages containing this phrase
 !gamble                        # Blocks messages containing this command
+discord.gg                     # Blocks Discord invite links
 ```
 
 ### 3. User ID Rules
 For more precise user blocking:
 ```
-user-id=123456789
+user-id=19264788    # Blocks Nightbot (more reliable than display-name)
 ```
 **Advantage:** User IDs never change, even if the user changes their display name.
 
-### 4. User Type Rules
+### 4. Message Type Rules
+
+```
+emote-only=1              # Blocks emote-only messages
+first-msg=1               # Blocks first-time chatters
+```
+
+### 5. User Type Rules
 Block based on user categories:
 ```
 user-type=mod
