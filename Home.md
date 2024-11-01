@@ -1,5 +1,11 @@
 # Rule Creation Guide
 
+![](https://github.com/user-attachments/assets/4b639d1f-373b-4cc7-a014-8d2d0cde5c7c)
+
+You can view/change the content rules by clicking the button in the address bar to open the pop-up
+
+![](https://github.com/user-attachments/assets/7cecdb2d-e85f-4e01-830c-950c7e49708d)
+
 ## Basic Rules
 
 The simplest way to create a rule is to use a basic text match. However, remember that simpler rules can have broader effects.
