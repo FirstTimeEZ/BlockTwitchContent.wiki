@@ -112,9 +112,9 @@ user-type=mod
 - These messages can be used to create content rules
 
 ## Notes
-
 - Rules are case-sensitive
 - More specific rules reduce false positives
 - The extension stores rules locally for privacy
+- Does not filter your own comments unless you refresh
 
 ⚠️ Remember: The more specific your rules, the less likely they are to accidentally block desired content.
