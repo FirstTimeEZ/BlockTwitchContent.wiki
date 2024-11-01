@@ -6,6 +6,24 @@ You can view/change the content rules by clicking the button in the address bar 
 
 ![](https://github.com/user-attachments/assets/7cecdb2d-e85f-4e01-830c-950c7e49708d)
 
+## Suggested Rules
+
+Some simple rules to get you started
+
+```
+display-name=StreamElements
+display-name=Streamlabs
+display-name=SoundAlerts
+display-name=Moobot
+display-name=Nightbot
+display-name=Fossabot
+!join
+!gamble
+!following
+!followage
+!links
+```
+
 ## Basic Rules
 
 The simplest way to create a rule is to use a basic text match. However, remember that simpler rules can have broader effects.
