@@ -6,15 +6,15 @@ You can view/change the content rules by clicking the button in the address bar 
 
 [![](https://i.imgur.com/fmsPzih.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
-## Hide Common Spam
+# Settings Bar
 
-You can hide common spam by clicking the toggle buttons in the pop-up window
+You can mouse-over a setting to see what it does, detailed explanations below.
 
-![](https://i.imgur.com/SdKimXl.png)
+[![](https://i.imgur.com/8nNqi94.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
-### Bots
+### Hide Bot Spam
 
-![](https://i.imgur.com/ohl4bFJ.png) Content containing the words below will be removed from chat if the `Hide Bots` setting is active
+[![](https://i.imgur.com/ohl4bFJ.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) Content containing the words below will be removed from chat if the `Hide Bots` setting is active
 
 ```
 StreamElements
@@ -26,13 +26,14 @@ Fossabot
 DeepBot
 WizeBot
 PhantomBot
+Streamlabs Chatbot
 Botisimo
 TwitchBot
 ```
 
-### Commands
+### Hide Command Spam
 
-![](https://i.imgur.com/UXkrU4E.png) Content containing the words below will be removed from chat if the `Hide Commands` setting is active
+[![](https://i.imgur.com/UXkrU4E.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) Content containing the words below will be removed from chat if the `Hide Commands` setting is active
 
 ```
 !join
@@ -50,6 +51,18 @@ TwitchBot
 !schedule
 !vote
 ```
+
+### View Removed Message History
+
+[![](https://i.imgur.com/63glI6e.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) Click the settings cog to open the removed message history in a new tab
+
+[![](https://i.imgur.com/AHfOIH1.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
+
+### Download List
+
+[![](https://i.imgur.com/qae1VAi.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) You can download the list of content rules any time by clicking the download button in the pop-up window
+
+---------
 
 ## Basic Rules
 
@@ -129,14 +142,6 @@ user-type=mod
 
 - You can see output from messages that are not blocked when `Debug Mode` is turned on
 - The output can be used to create content rules.
-
-## Finding Removed Messages
-
-[![](https://i.imgur.com/bPuow86.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
-
-- All blocked messages appear in the browser console as warnings
-- Format: `removed message: [message data]`
-- These messages can be used to create content rules
 
 ## Notes
 - Rules are case-sensitive
