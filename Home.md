@@ -4,8 +4,7 @@
 
 You can view/change the content rules by clicking the button in the address bar to open the pop-up
 
-[![](https://i.imgur.com/mt6k4bs.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
-
+[![](https://i.imgur.com/fmsPzih.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 ## Hide Common Spam
 
@@ -27,7 +26,6 @@ Fossabot
 DeepBot
 WizeBot
 PhantomBot
-Streamlabs Chatbot
 Botisimo
 TwitchBot
 ```
