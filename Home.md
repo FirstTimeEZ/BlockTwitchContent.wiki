@@ -6,22 +6,51 @@ You can view/change the content rules by clicking the button in the address bar 
 
 [![](https://i.imgur.com/mt6k4bs.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
-## Suggested Rules
 
-Some simple rules to get you started, this will block some bots and a good amount of chat spam.
+# Hide Common Spam
+
+You can hide common spam by clicking the toggle buttons in the pop-up window
+
+![](https://i.imgur.com/SdKimXl.png)
+
+### Bots
+
+![](https://i.imgur.com/ohl4bFJ.png) Content containing the words below will be removed from chat if the `Hide Bots` setting is active
 
 ```
-display-name=StreamElements
-display-name=Streamlabs
-display-name=SoundAlerts
-display-name=Moobot
-display-name=Nightbot
-display-name=Fossabot
+StreamElements
+Streamlabs
+SoundAlerts
+Moobot
+Nightbot
+Fossabot
+DeepBot
+WizeBot
+PhantomBot
+Streamlabs Chatbot
+Botisimo
+TwitchBot
+```
+
+### Commands
+
+![](https://i.imgur.com/UXkrU4E.png) Content containing the words below will be removed from chat if the `Hide Commands` setting is active
+
+```
 !join
 !gamble
 !following
 !followage
 !links
+!points
+!hype
+!uptime
+!commands
+!watchtime
+!socials
+!donate
+!schedule
+!vote
 ```
 
 ## Basic Rules
