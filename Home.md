@@ -7,7 +7,7 @@ You can view/change the content rules by clicking the button in the address bar 
 [![](https://i.imgur.com/mt6k4bs.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 
-# Hide Common Spam
+## Hide Common Spam
 
 You can hide common spam by clicking the toggle buttons in the pop-up window
 
