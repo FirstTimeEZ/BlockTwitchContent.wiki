@@ -4,7 +4,7 @@
 
 You can view/change the content rules by clicking the button in the address bar to open the pop-up
 
-![](https://github.com/user-attachments/assets/7cecdb2d-e85f-4e01-830c-950c7e49708d)
+![](https://i.imgur.com/vBlm6hn.png)
 
 ## Suggested Rules
 
