@@ -58,6 +58,8 @@ TwitchBot
 
 [![](https://i.imgur.com/AHfOIH1.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
+[![](https://github.com/user-attachments/assets/de4a0039-b5cc-42e7-b2b8-1d5e913201bd)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
+
 ### Download List
 
 [![](https://i.imgur.com/qae1VAi.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) You can download the list of content rules any time by clicking the download button in the pop-up window
