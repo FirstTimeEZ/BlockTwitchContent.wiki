@@ -1,10 +1,10 @@
 # Rule Creation Guide
 
-![](https://github.com/user-attachments/assets/4b639d1f-373b-4cc7-a014-8d2d0cde5c7c)
+[![](https://i.imgur.com/daNrPlm.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 You can view/change the content rules by clicking the button in the address bar to open the pop-up
 
-![](https://i.imgur.com/vBlm6hn.png)
+[![](https://i.imgur.com/Lcel773.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 ## Suggested Rules
 
@@ -98,14 +98,14 @@ user-type=mod
 
 ## Advanced Rules
 
-![](https://i.imgur.com/ddLFyJm.png)
+[![](https://i.imgur.com/ddLFyJm.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 - You can see output from messages that are not blocked when `Debug Mode` is turned on
 - The output can be used to create content rules.
 
 ## Finding Removed Messages
 
-![](https://i.imgur.com/bPuow86.png)
+[![](https://i.imgur.com/bPuow86.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 - All blocked messages appear in the browser console as warnings
 - Format: `removed message: [message data]`
