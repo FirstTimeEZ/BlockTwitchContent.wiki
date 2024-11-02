@@ -4,7 +4,7 @@
 
 You can view/change the content rules by clicking the button in the address bar to open the pop-up
 
-[![](https://i.imgur.com/Lcel773.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
+[![](https://i.imgur.com/mt6k4bs.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 ## Suggested Rules
 
