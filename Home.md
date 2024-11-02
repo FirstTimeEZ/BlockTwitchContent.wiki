@@ -98,14 +98,14 @@ user-type=mod
 
 ## Advanced Rules
 
-![Screenshot 2024-11-01 222958](https://github.com/user-attachments/assets/bb862054-46ce-43b3-b8aa-c7ddf402de89)
+![](https://i.imgur.com/ddLFyJm.png)
 
 - You can see output from messages that are not blocked when `Debug Mode` is turned on
 - The output can be used to create content rules.
 
 ## Finding Removed Messages
 
-![Screenshot 2024-11-01 222940](https://github.com/user-attachments/assets/ab7200c4-715f-46e2-af98-43eb76d9d657)
+![](https://i.imgur.com/bPuow86.png)
 
 - All blocked messages appear in the browser console as warnings
 - Format: `removed message: [message data]`
