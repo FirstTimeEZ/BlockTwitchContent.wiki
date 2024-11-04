@@ -56,7 +56,7 @@ TwitchBot
 
 [![](https://i.imgur.com/63glI6e.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/) Click the settings cog to open the removed message history in a new tab
 
-[![](https://i.imgur.com/AHfOIH1.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
+[![](https://i.imgur.com/q2Alb4O.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 [![](https://github.com/user-attachments/assets/de4a0039-b5cc-42e7-b2b8-1d5e913201bd)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
