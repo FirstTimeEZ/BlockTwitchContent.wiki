@@ -10,7 +10,7 @@ You can view/change the content rules by clicking the button in the address bar 
 
 You can mouse-over a setting to see what it does, detailed explanations below.
 
-[![](https://i.imgur.com/8nNqi94.png)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
+[![](https://i.imgur.com/Ly4ONTR.gif)](https://addons.mozilla.org/en-US/firefox/addon/block-twitch-content/)
 
 ### Hide Bot Spam
 
